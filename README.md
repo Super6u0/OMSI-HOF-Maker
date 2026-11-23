@@ -1,8 +1,8 @@
-# OMSI HOF Maker v1.3
+# OMSI HOF Maker
 
 **OMSI HOF Maker by Super6uo** is a tool for creating KMB (Kowloon Motor Bus) and LWB (Long Win Bus) HOF files for **OMSI 2 / OpenOMSI**. It integrates Hoilun electronic destination-display data, generates DPIP images, and downloads and combines bus-stop announcement audio.
 
-[**Download OMSI HOF Maker v1.3**](https://github.com/kowinleung/OMSI-HOF-Maker/releases)
+[**Download OMSI HOF Maker**](https://github.com/kowinleung/OMSI-HOF-Maker/releases)
 
 > Before using the program, install the **KMB Electronic Display Integration Project (九巴電牌集成計劃)** and read its **Readme 2.0**. This prerequisite is specified in the user guide. The guide does not include a download URL for that package, so please obtain it from its original distribution.
 
